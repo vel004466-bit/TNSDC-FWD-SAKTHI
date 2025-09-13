@@ -1,0 +1,155 @@
+/* Global Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f4f4f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Contact Form Styles */
+
+#contactForm {
+
+  max-width: 500px;
+
+  margin: 50px auto;
+
+  padding: 25px;
+
+  background: #fff;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+}
+
+#contactForm h2 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #222;
+
+}
+
+#contactForm label {
+
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-weight: bold;
+
+  color: #444;
+
+}
+
+#contactForm input,
+
+#contactForm textarea {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 18px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+#contactForm input:focus,
+
+#contactForm textarea:focus {
+
+  border-color: #4CAF50;
+
+  box-shadow: 0 0 6px rgba(76,175,80,0.3);
+
+  outline: none;
+
+}
+
+#contactForm textarea {
+
+  min-height: 120px;
+
+  resize: vertical;
+
+}
+
+#contactForm button {
+
+  width: 100%;
+
+  padding: 14px;
+
+  background: #4CAF50;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: background 0.3s ease;
+
+}
+
+#contactForm button:hover {
+
+  background: #43a047;
+
+}
+
+#formMsg {
+
+  margin-top: 12px;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  color: #d32f2f; /* red for errors */
+
+}
+
+/* Success feedback */
+
+#formMsg.success {
+
+  color: #388e3c;
+
+}
